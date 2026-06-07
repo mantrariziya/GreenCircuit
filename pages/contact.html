@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact GreenCircuit for more information about e-waste management and recycling.">
+    <title>Contact | GreenCircuit</title>
+    <link rel="stylesheet" href="../assets/css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="nav-logo">
+                <span class="logo-icon">♻️</span>
+                <span class="logo-text-main">Green</span><span class="logo-text-accent">Circuit</span>
+            </a>
+            <button class="nav-toggle" aria-label="Toggle navigation">
+                <span class="hamburger"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About E-Waste</a></li>
+                <li><a href="sources.html" class="nav-link">Sources</a></li>
+                <li><a href="impacts.html" class="nav-link">Impacts</a></li>
+                <li><a href="recycling.html" class="nav-link">Recycling</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <header class="page-header">
+        <div class="container">
+            <div class="tag" style="margin: 0 auto var(--spacing-md);">Get In Touch</div>
+            <h1 class="page-title">Contact Us</h1>
+            <p class="page-subtitle">Questions, feedback, or collaboration — we're here.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-form-container animate-in">
+                        <h2 class="section-title-left">Send Us a <span>Message</span></h2>
+                        <p class="form-description">
+                            Have questions about e-waste? Want to learn more about recycling options? Looking for resources for a school project? Fill out the form below.
+                        </p>
+
+                        <img src="../assets/images/1586769852836-bc069f19e1b6.jpg" alt="Person sending email contact" class="contact-form-image">
+
+                        <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+                            <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE">
+                            <input type="hidden" name="subject" value="New Contact Form Submission — GreenCircuit">
+                            <input type="hidden" name="from_name" value="GreenCircuit Website">
+
+                            <div class="form-group">
+                                <label for="name" class="form-label">Full Name <span class="required">*</span></label>
+                                <input type="text" id="name" name="name" class="form-input" placeholder="Enter your full name" required>
+                                <span class="error-message" id="nameError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email" class="form-label">Email Address <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="Enter your email address" required>
+                                <span class="error-message" id="emailError"></span>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message" class="form-label">Message <span class="required">*</span></label>
+                                <textarea id="message" name="message" class="form-input form-textarea" placeholder="Write your message here..." rows="5" required></textarea>
+                                <span class="error-message" id="messageError"></span>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span class="btn-text">Send Message</span>
+                                <span class="btn-loading" style="display: none;">Sending...</span>
+                            </button>
+                        </form>
+
+                        <div id="formSuccess" class="form-message success" style="display: none;">
+                            <span class="message-icon">✓</span>
+                            <p>Thank you! Your message has been received. We'll respond within 24–48 hours.</p>
+                        </div>
+                        <div id="formError" class="form-message error" style="display: none;">
+                            <span class="message-icon">✕</span>
+                            <p>Something went wrong. Please try again later.</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info animate-in">
+                        <h2 class="section-title-left">Contact <span>Information</span></h2>
+
+                        <div class="contact-map">
+                            <img src="../assets/images/1526778548025-fa2f459cd5c1.jpg" alt="City aerial map location">
+                        </div>
+
+                        <div class="info-cards">
+                            <div class="info-card">
+                                <div class="info-icon">📍</div>
+                                <div>
+                                    <h4>Address</h4>
+                                    <p>123 Green Street<br>Eco City, EC 12345</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon">📧</div>
+                                <div>
+                                    <h4>Email</h4>
+                                    <p>info@greencircuit.org<br>support@greencircuit.org</p>
+                                </div>
+                            </div>
+                            <div class="info-card">
+                                <div class="info-icon">📞</div>
+                                <div>
+                                    <h4>Phone</h4>
+                                    <p>+1 (555) 123-4567<br>Mon–Fri, 9am–5pm</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <h3>Follow Us</h3>
+                            <div class="social-icons">
+                                <a href="#" class="social-icon" aria-label="Facebook">
+                                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/facebook.svg" alt="Facebook" width="20" height="20">
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Twitter/X">
+                                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/x.svg" alt="X" width="20" height="20">
+                                </a>
+                                <a href="#" class="social-icon" aria-label="Instagram">
+                                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/instagram.svg" alt="Instagram" width="20" height="20">
+                                </a>
+                                <a href="#" class="social-icon" aria-label="LinkedIn">
+                                    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v9/icons/linkedin.svg" alt="LinkedIn" width="20" height="20">
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="quick-links">
+                            <h3>Quick Links</h3>
+                            <ul>
+                                <li><a href="about.html">Learn About E-Waste</a></li>
+                                <li><a href="recycling.html">Recycling Process</a></li>
+                                <li><a href="impacts.html">Environmental Impact</a></li>
+                                <li><a href="sources.html">Sources of E-Waste</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Frequently Asked <span>Questions</span></h2>
+                <div class="faq-grid">
+                    <div class="faq-item animate-in">
+                        <h3>Where can I recycle my old electronics?</h3>
+                        <p>You can recycle electronics at manufacturer take-back programs, retailers like Best Buy and Staples, local municipal recycling centers, or community e-waste collection events.</p>
+                    </div>
+                    <div class="faq-item animate-in">
+                        <h3>Is it safe to throw electronics in regular trash?</h3>
+                        <p>No. Electronics contain toxic materials like lead, mercury, and cadmium that can leach into soil and groundwater. Always recycle e-waste through proper channels.</p>
+                    </div>
+                    <div class="faq-item animate-in">
+                        <h3>How do I erase data before recycling?</h3>
+                        <p>For computers, use data wiping software. For phones, perform a factory reset. For extra security, physically destroy hard drives or use certified data destruction services.</p>
+                    </div>
+                    <div class="faq-item animate-in">
+                        <h3>What happens to my recycled electronics?</h3>
+                        <p>Recycled electronics are sorted, dismantled, and processed to recover valuable materials like gold, silver, copper, and plastics — which are then used to manufacture new products.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div>
+                    <div class="footer-brand-wrap">
+                        <span class="logo-icon">♻️</span>
+                        <span class="logo-text-main">Green</span><span class="logo-text-accent">Circuit</span>
+                    </div>
+                    <p class="footer-text">Promoting responsible electronic waste management for a cleaner, greener future.</p>
+                </div>
+                <nav class="footer-nav">
+                    <a href="about.html">About</a>
+                    <a href="sources.html">Sources</a>
+                    <a href="impacts.html">Impacts</a>
+                    <a href="recycling.html">Recycling</a>
+                    <a href="contact.html">Contact</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">© 2025 GreenCircuit — E-Waste Awareness Project</p>
+                <p class="footer-credit">Designed & Developed by <a href="#">Mantra Riziya</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/script.js"></script>
+</body>
+</html>
